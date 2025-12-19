@@ -1,0 +1,7 @@
+{
+  "name": "Munkith - Roadside Assistance",
+  "description": "MVP for on-demand car service and roadside assistance. Features geolocation, service selection, and AI-assisted diagnostics.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
